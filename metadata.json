@@ -1,0 +1,6 @@
+{
+  "name": "CarnetPro",
+  "description": "Application mobile et bureau pour enseignant : gestion des classes par année scolaire, notes avec 4 évaluations et compteur +/-, absences, emploi du temps avec rappels, statistiques, bulletins PDF et base SQLite avec synchronisation cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
